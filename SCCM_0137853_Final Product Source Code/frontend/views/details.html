@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head><title>Details Component</title></head>
+<body>
+<section id="book-details-page" class="view-state">
+    <div class="back-navigation" style="display: flex; align-items: center; gap: 1.2rem; margin-bottom: 2.5rem; padding-top: 0.5rem;">
+        <button class="btn-back" id="btn-back-to-results" style="background: #3e2723; color: #fff; border: none; border-radius: 20px; padding: 0.5rem 1.8rem; font-size: 0.95rem; font-weight: 500; cursor: pointer; display: inline-flex; align-items: center; gap: 0.5rem; height: auto;">
+            <span>&lt;</span> BACK
+        </button>
+        <div class="home-icon-trigger" id="nav-logo-alt" style="cursor: pointer; display: flex; align-items: center;">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="color: var(--text-main, #3e2723); opacity: 0.85;">
+                <path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/>
+                <polyline points="9 22 9 12 15 12 15 22"/>
+            </svg>
+        </div>
+    </div>
+
+    <div class="card-form-container page-card-view" style="display: flex; flex-direction: row; align-items: stretch; padding: 4rem; gap: 4rem; margin-bottom: 2.5rem; text-align: left;">
+        
+        <div class="details-hero-pane" style="flex: 1.2; display: flex; flex-direction: column; justify-content: center;">
+            <h2 class="book-detail-title" id="detail-title" style="font-size: 3.2rem; font-weight: 500; color: var(--text-main); margin: 0 0 0.5rem 0; line-height: 1.15;"></h2>
+            <p class="book-detail-author" id="detail-author" style="font-size: 2.2rem; font-weight: 400; color: var(--text-main); margin: 0; opacity: 0.95;"></p>
+        </div>
+
+        <div class="details-divider-line" style="width: 3px; background-color: rgba(62, 39, 35, 0.15); border-radius: 2px;"></div>
+
+        <div class="metadata-pane" style="flex: 1; display: flex; flex-direction: column; justify-content: center; gap: 2rem; padding-left: 1rem;">
+            <span class="meta-tag" style="font-size: 2rem; font-weight: 700; color: var(--text-main); margin-bottom: 0.5rem; display: block;">Metadata</span>
+            
+            <div class="meta-row">
+                <div class="meta-label" style="font-size: 1.4rem; font-weight: 700; color: var(--text-main); margin-bottom: 0.2rem;">Genre</div>
+                <div class="meta-value" id="detail-genre" style="font-size: 1.35rem; color: var(--text-main); opacity: 0.85;"></div>
+            </div>
+        </div>
+    </div>
+
+    <div class="card-form-container page-card-view" style="padding: 3rem 4rem; text-align: left; margin-top: 2rem;">
+        <h3 class="meta-label" style="font-size: 1.6rem; font-weight: 700; color: var(--text-main); margin: 0 0 0.8rem 0;">Description</h3>
+        <p class="meta-value description-text" id="detail-description" style="font-size: 1.35rem; line-height: 1.6; color: var(--text-main); margin: 0; opacity: 0.9;"></p>
+    </div>
+</section>
+</body>
+</html>

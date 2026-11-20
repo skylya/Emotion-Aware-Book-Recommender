@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Recommendations Component</title>
+</head>
+<body>
+
+<section id="recommendation-page" class="view-state">
+    <div class="card-form-container page-card-view text-center">
+
+        <div class="results-header" style="margin-bottom: 2.5rem; display: flex; flex-direction: column; align-items: center; gap: 1rem;">
+            <h2 class="section-heading" style="font-size: 2.8rem; font-weight: 700; color: var(--text-main, #3e2723); margin: 0;">
+                Your Recommendations
+            </h2>
+
+            <p class="strategy-badge" id="strategy-display-tag"
+               style="display: inline-block; background-color: rgba(62, 39, 35, 0.08); color: var(--text-main, #3e2723); padding: 0.6rem 2rem; font-size: 1.1rem; font-weight: 500; border-radius: 50px; margin: 0.5rem 0 0 0; text-align: center; width: fit-content; min-width: 220px;">
+            </p>
+
+        </div>
+
+        <!-- Skeleton Loader -->
+        <div id="skeleton-loader" class="books-grid" style="display:none;">
+            <div class="skeleton-card"></div>
+            <div class="skeleton-card"></div>
+            <div class="skeleton-card"></div>
+        </div>
+
+        <!-- Real Results -->
+        <div id="recommendations-grid" class="books-grid" style="display:none;">
+        </div>
+
+        <div class="fallback-footer text-center" style="margin-top: 3rem;">
+            <p class="label-muted" style="color: var(--text-muted); font-size: 1.1rem; margin-bottom: 0.8rem;">
+                Not quite what you're feeling?
+            </p>
+
+            <button class="btn btn-danger" id="btn-reset-emotion">
+                RESET EMOTION
+            </button>
+        </div>
+
+    </div>
+</section>
+
+</body>
+</html>

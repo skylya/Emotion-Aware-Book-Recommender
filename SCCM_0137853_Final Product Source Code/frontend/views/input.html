@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head><title>Input Component</title></head>
+<body>
+<section id="emotion-input-page" class="view-state">
+    <div class="card-form-container page-card-view">
+        <h2 class="section-heading text-center">How Are You Feeling Today?</h2>
+        <div class="form-group" style="margin-bottom: 2rem;">
+            <textarea 
+                id="user-emotion-input" 
+                placeholder="I've just been feeling really down lately because things haven't been going the way I hoped..."
+                rows="5"
+                maxlength="500"
+            ></textarea>
+
+            <p class="character-counter">
+                <span id="charCount">0</span>/500 characters
+            </p>
+        </div>
+        <div class="action-button-group">
+            <button class="btn" id="btn-analyze-emotion">ANALYZE EMOTION</button>
+        </div>
+    </div>
+</section>
+</body>
+</html>
